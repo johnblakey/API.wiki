@@ -1,1 +1,1 @@
-[api.windy.com](https://api.windy.com)
+For user related questions or discussions see [community.windy.com](https://community.windy.com/)
