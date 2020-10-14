@@ -1,1 +1,1 @@
-[windy.com](https://windy.com)
+[api.windy.com](https://api.windy.com)
