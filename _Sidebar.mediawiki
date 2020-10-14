@@ -1,3 +1,0 @@
-* Navigation
-** home|Home Page
-** gettingstarted|Getting Started
