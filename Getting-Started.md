@@ -1,6 +1,6 @@
 Windy API enables you to create your own Windy Apps with minimum effort. You do not need any server, and you can have your Windy App up and running in less than 5 minutes. 
 
-Once you are logged in API console at [https://api.windy.com](https://api.windy.com), you can create one or  more Windy Apps by adding JS, CSS or HTML code to Windy. 
+Once you are logged in API console at [api.windy.com](https://api.windy.com), you can create one or  more Windy Apps by adding JS, CSS or HTML code to Windy. 
 
 Your published Windy App will be accessible on `https://mywindy.com/your-username/name-of-your-app`, or if you prefer private app, the URL will be somewhat mangled like `https://mywindy.com/your-username/507f191e810c19729de860ea`
 
